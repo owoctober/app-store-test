@@ -1,17 +1,17 @@
 {
-  "name": "Whoami",
-  "id": "whoami",
+  "name": "Sharkey",
+  "id": "sharkey",
   "available": true,
-  "short_desc": "Tiny Go server that prints os information and HTTP request to output.",
-  "author": "traefik",
-  "port": 8382,
+  "short_desc": "idk",
+  "author": "sharkey",
+  "port": 3000,
   "categories": [
-    "utilities"
+    "social"
   ],
   "description": "Tiny Go webserver that prints OS information and HTTP request to output.",
   "tipi_version": 2,
   "version": "v1.11.0",
-  "source": "https://github.com/traefik/whoami",
+  "source": "https://github.com/cutiekey/cutiekey",
   "exposable": true,
   "supported_architectures": [
     "arm64",
