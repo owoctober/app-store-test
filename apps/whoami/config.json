@@ -1,24 +1,90 @@
 {
-  "name": "Sharkey",
-  "id": "sharkey",
-  "available": true,
-  "short_desc": "idk",
-  "author": "sharkey",
-  "port": 3000,
-  "categories": [
-    "social"
-  ],
-  "description": "Tiny Go webserver that prints OS information and HTTP request to output.",
-  "tipi_version": 2,
-  "version": "v1.11.0",
-  "source": "https://github.com/cutiekey/cutiekey",
-  "exposable": true,
-  "supported_architectures": [
-    "arm64",
-    "amd64"
-  ],
-  "created_at": 1745082405284,
-  "updated_at": 1745674974072,
-  "dynamic_config": true,
-  "form_fields": []
+	"name": "phpbb/phpbb",
+	"description": "phpBB Forum Software application",
+	"type": "project",
+	"keywords": ["phpbb", "forum"],
+	"homepage": "https://www.phpbb.com",
+	"license": "GPL-2.0-only",
+	"authors": [
+		{
+			"name": "phpBB Limited",
+			"email": "operations@phpbb.com",
+			"homepage": "https://www.phpbb.com/go/authors"
+		}
+	],
+	"support": {
+		"issues": "https://tracker.phpbb.com",
+		"forum": "https://www.phpbb.com/community/",
+		"docs": "https://www.phpbb.com/support/docs/",
+		"irc": "irc://irc.libera.chat/phpbb",
+		"chat": "https://www.phpbb.com/support/chat/"
+	},
+	"scripts": {
+		"post-update-cmd": "echo 'You MUST manually modify the clean-vendor-dir target in build/build.xml when adding or upgrading dependencies.'"
+	},
+	"replace": {
+		"phpbb/phpbb-core": "self.version"
+	},
+	"require": {
+		"php": "^8.1",
+		"ext-pdo": "*",
+		"ext-zip": "*",
+		"ext-zlib": "*",
+		"ext-sodium": "*",
+		"bantu/ini-get-wrapper": "~1.0",
+		"carlos-mg89/oauth": "^0.8.15",
+		"composer/composer": "^2.0",
+		"composer/installers": "^1.9",
+		"composer/package-versions-deprecated": "^1.11",
+		"doctrine/dbal": "^3.9",
+		"google/recaptcha": "~1.1",
+		"guzzlehttp/guzzle": " ^7.0",
+		"marc1706/fast-image-size": "^1.1",
+		"minishlink/web-push": "^8.0",
+		"s9e/text-formatter": "^2.0",
+		"symfony/config": "^6.3",
+		"symfony/console": "^6.3",
+		"symfony/dependency-injection": "^6.3",
+		"symfony/error-handler": "^6.3",
+		"symfony/event-dispatcher": "^6.3",
+		"symfony/filesystem": "^6.3",
+		"symfony/finder": "^6.3",
+		"symfony/http-foundation": "^6.3",
+		"symfony/http-kernel": "^6.3",
+		"symfony/polyfill-mbstring": "^1.23",
+		"symfony/mailer": "^6.3",
+		"symfony/mime": "^6.3",
+		"symfony/process": "^6.3",
+		"symfony/proxy-manager-bridge": "^6.3",
+		"symfony/routing": "^6.3",
+		"symfony/twig-bridge": "^6.3",
+		"symfony/yaml": "^6.3",
+		"twig/twig": "^3.14"
+	},
+	"require-dev": {
+		"laravel/homestead": "~14.4",
+		"misantron/dbunit": "~5.0",
+		"phing/phing": "~2.4",
+		"phpunit/phpunit": "^10.0",
+		"squizlabs/php_codesniffer": "~3.4",
+		"symfony/browser-kit": "^6.3",
+		"symfony/css-selector": "^6.3",
+		"symfony/dom-crawler": "^6.3",
+		"symfony/http-client": "^6.3",
+		"vimeo/psalm": "^5.18.0",
+		"psalm/plugin-symfony": "^v5.1.0"
+	},
+	"extra": {
+		"branch-alias": {
+			"dev-master": "4.0.x-dev"
+		}
+	},
+	"config": {
+		"platform": {
+			"php": "8.1.0"
+		},
+		"allow-plugins": {
+			"composer/installers": true
+		}
+	}
 }
